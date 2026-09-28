@@ -1,3 +1,89 @@
+# CoFrance v2.3.6 Changelog
+
+### Improvements
+- CPDLC Uplink reliability
+- CPDLC now prevents LOGON and Auto LOGOFF for flights below FL150
+- CPDLC connections is retained between server requests to avoid timeouts on some network configurations
+- Added Sector Load window to User Manual
+- Y-value of Sector load window is now adjustable using scroll wheel
+- Improved runway assignment logic
+
+### Additions
+- Added compatibility with new AMAN Plugin
+- Added ICAO navaid map symbols (VOR/DME, DME, VOR, NDB, basic navaid, TACAN, VORTAC)
+
+### Fixes
+- Fixed CPDLC sent CFL being incorrect
+- Fixed ASPD popup Mode S reported values being incorrect
+- Fixed TAKAS missing from OCA Waypoint list
+- Fixed Waypoint List using incorrect ETAs
+- Fixed crash hazard in Waypoint List sorting
+- Fixed Anti-Overlap being always on when tag format selected
+- Fixed race condition on maps reload
+- Fixed freeze on neighbor sector connection
+- Fixed crash hazard in CPDLC polling, which read EuroScope flight plans from a background thread
+- Fixed crash hazard when a config, preference, tag format, TMA filter, view, font or aircraft file changes while EuroScope is running
+
+
+# CoFrance v2.3.5 Changelog
+
+### Improvements
+- Reverted RFL to show filed RFL instead of highest on route
+- Modified Contact Me action position inside Callsign Menu
+- Removed ASSR notification reappears if flight is changing its SSR
+- Now using Central Squawk for SSR assignments
+- Rewrite of TCT & STCA
+- Custom ETA calculation for route
+- Better mode S downlinked IAS and MACH computation
+
+### Additions
+- Added built-in Browser window
+- Added `.cofrance manual` command to open CoFrance User Manual
+- Added DUPE notification based on Central Squawk reports
+- Added "Next" sector notification
+- Added STAR notification
+- Added CPA in QDM/SEP Tag
+- Added vSID Compatibility
+- Added VATCAN Booking Compatibility
+
+### Fixes
+- Fixed COPX showing in Tagged tag even if flight was cleared to this waypoint
+- Fixed Areas min/max levels display
+- Fixed APW alert not stopping when flight left the Area
+- Fixed IDENT notification being wrong color
+- Fixed display conditions of Invalid SSR notification
+- Fixed flight not being minimized when handed off and setting enabled
+- Fixed pseudo pilot mode not working if not controller
+- Fixed scratchpad not being cleared on release
+- Fixed "Continue" button in assigned rate popup when flight descending
+- Fixed Assigned rate sign not displaying in tag
+- Fixed reentry symbol logic
+- Fixed RAM triggering instantly in some instances
+
+
+# CoFrance v2.3.4 Changelog
+
+### Improvements
+- Fewer false positive STCA Alerts
+- Incorrect SSR Notification now showing on coordinated, and transfer in flights
+
+### Additions
+- Pseudo Pilot mode to open default Euroscope popups instead of CoFrance to drive Simulator pilots
+- Added filtering option inside frequency list menu
+- Added command definition in User Manual (Section 3.16)
+
+### Fixes
+- Fixed overwritten CPDLC messages if sent too fast
+- Fixed race condition on CPDLC messages publish
+- Fixed doubled CPDLC History window entries on CFL clearance
+- Fixed tag field rectangle height
+- Fixed minimized tag position
+- Fixed REL being displayed after handoff on ADVISORY
+- Fixed NAVAID command not accepting 4 char FIX
+- Fixed `.ring` command crashing if no ring number was provided
+- Fixed CR tooltip showing previous controller when selft tracking flight
+
+
 # CoFrance v2.3.3 Changelog
 
 ### Fixes
