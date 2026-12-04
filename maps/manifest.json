@@ -208,6 +208,8 @@
             "0_CCA_Nantes",
             "1_CCA_Nantes_MVA",
             "2_CCA_Nantes_TMA",
+			"3_CCA_Nantes_IFR_points",
+			"4_CCA_Nantes_VFR_points",
             "4_CCA_Nantes_VFR"
         ]
     },
