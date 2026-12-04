@@ -6215,7 +6215,7 @@
               "LFPB"
             ]
           },
-          "priority": 0,
+          "priority": 3,
           "filtered": false,
           "style": {
             "track_symbol": "circle",
